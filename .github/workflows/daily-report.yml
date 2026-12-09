@@ -1,0 +1,75 @@
+name: Daily open-source report
+
+on:
+  schedule:
+    - cron: "0 1 * * *"  # 北京时间 09:00（UTC+8）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-open-source-report
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Install PowerShell
+        uses: microsoft/setup-powershell@v2
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch GitHub projects
+        shell: pwsh
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ./scripts/fetch_new_projects.ps1 -OutFile reports/latest-new.json
+
+      - name: Check Bilibili exposure
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          $data = Get-Content reports/latest-new.json -Raw | ConvertFrom-Json
+          $items = @($data.selected | ForEach-Object { $_.full_name })
+
+          if ($items.Count -gt 0) {
+            ./scripts/check_bilibili.ps1 `
+              -Items $items `
+              -OutFile reports/bili-exposure.json
+          }
+
+      - name: Render HTML
+        run: |
+          python scripts/render_daily_report.py `
+            --input reports/latest-new.json `
+            --bilibili reports/bili-exposure.json `
+            --output-dir docs
+
+      - name: Commit and push report
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/star_history.jsonl reports/latest-new.json reports/bili-exposure.json docs
+
+          if git diff --cached --quiet; then
+            echo "No report changes."
+            exit 0
+          fi
+
+          git commit -m "chore: update daily open-source report"
+          git push
