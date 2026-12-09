@@ -1,0 +1,12 @@
+# token 文件：绝不入库
+.github_token
+*.token
+
+# 临时调试产物
+reports/tmp*.json
+reports/tmp*.html
+reports/bili-author-check.json
+
+# 系统杂项
+Thumbs.db
+Desktop.ini

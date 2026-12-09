@@ -1,0 +1,303 @@
+{
+    "generated_at":  "2026-12-09T09:52:52",
+    "mode":  "items",
+    "results":  [
+                    {
+                        "name":  "OpenG3",
+                        "topic":  "大疆 G3 模拟",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  17,
+                        "topic_max_play":  17871,
+                        "topic_titles":  [
+                                             "〖T.O.P.〗【技术】史上最低价格，“大疆眼镜”无损接入模拟方案！ (17871)",
+                                             "暗区突围G3新套件2发秒6套，G3成FAL上位了！暗区突围无限 (14542)",
+                                             "奇艺魔方格新品MFG G3 重磅来袭！ (14493)"
+                                         ]
+                    },
+                    {
+                        "name":  "fuck-visor",
+                        "topic":  "大疆 G3 模拟",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  17,
+                        "topic_max_play":  17871,
+                        "topic_titles":  [
+                                             "〖T.O.P.〗【技术】史上最低价格，“大疆眼镜”无损接入模拟方案！ (17871)",
+                                             "暗区突围G3新套件2发秒6套，G3成FAL上位了！暗区突围无限 (14542)",
+                                             "奇艺魔方格新品MFG G3 重磅来袭！ (14493)"
+                                         ]
+                    },
+                    {
+                        "name":  "DroneSim",
+                        "topic":  "ESP32 无人机 图传",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  19,
+                        "topic_max_play":  72057,
+                        "topic_titles":  [
+                                             "无人机全套教程｜无人机开发课程（附全套代码） (72057)",
+                                             "【乐鑫教程】| ESP32-S2 Wi-Fi 遥控无人机 ESP-Drone 开发指引 (52396)",
+                                             "【重磅开源】怎样用ESP32实现图传控制系统 (42078)"
+                                         ]
+                    },
+                    {
+                        "name":  "VolAnti",
+                        "topic":  "光纤 无人机 探测",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  466721,
+                        "topic_titles":  [
+                                             "无人机悬停，汽车突然启动，结果会怎么样？ (466721)",
+                                             "俄军光纤无人机实战库尔斯克，画面忒高清，会被人顺着网线摸过来吗？ (343912)",
+                                             "解密 无人机光纤为什么在大毛二毛那里很受欢迎？ (126472)"
+                                         ]
+                    },
+                    {
+                        "name":  "oui-spy-recon-app",
+                        "topic":  "WiFi 无人机 探测",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  62205,
+                        "topic_titles":  [
+                                             "教学大疆无人机UOM实名登记，绝对保姆级手把手教学，一看就会 视频有点长，内容很重要，关乎你我，一定要耐心看完。 (62205)",
+                                             "【无人机理论】第1讲  无人机概述 (52832)",
+                                             "【黑科技】隔墙定位：基于ESP32的WiFi可视化雷达系统 (42072)"
+                                         ]
+                    },
+                    {
+                        "name":  "kepyur",
+                        "topic":  "RTL8812 FPV",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  12,
+                        "topic_max_play":  135889,
+                        "topic_titles":  [
+                                             "「咩咩焊接」打造仅7元的RTL8812AU无线网卡 USB 5G WiFi Kail免驱兼容性巨好 PCB开源 (135889)",
+                                             "性价比最高的USB网卡！RTL8812BU芯片网卡 (74494)",
+                                             "仅要11.5元包邮，与RTL8812au性能相同，还有蓝牙模块？同时兼容win linux等等 (19219)"
+                                         ]
+                    },
+                    {
+                        "name":  "lingbot-map-v2",
+                        "topic":  "流式 3D 重建",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  1,
+                        "mention_max_play":  1267,
+                        "mention_titles":  [
+                                               "单目流式 3D 重建走远必漂？拆解 LingBot-Map 2.0 的记忆重整固机制与开源代码真相 (1267)"
+                                           ],
+                        "topic_hits":  19,
+                        "topic_max_play":  65740,
+                        "topic_titles":  [
+                                             "2025强推！入门级的研究生研究方向：三维重建+3D点云全套保姆级教程！学完论文可随便发！！！ (65740)",
+                                             "细胞流式图数据处理 (15935)",
+                                             "最新开源单目三维重建Fast3r！！效果惊艳！！本地部署教程，一键调用非常方便 (8059)"
+                                         ]
+                    },
+                    {
+                        "name":  "ABot-Recon",
+                        "topic":  "流式三维重建",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  2,
+                        "topic_max_play":  74,
+                        "topic_titles":  [
+                                             "流式三维重建 (74)",
+                                             "Robbyant发布LingBot-Map 2.0：官方称可再巩固的流式三维重建 (25)"
+                                         ]
+                    },
+                    {
+                        "name":  "shramko-analog-fpv-link",
+                        "topic":  "模拟 图传 Goggles",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  19,
+                        "topic_max_play":  34917,
+                        "topic_titles":  [
+                                             "手机当屏幕用，低成本高清图传wifilink2开箱+新手教程【RunCam狼天科技】 (34917)",
+                                             "视觉模块实现无线图传最简单的方式了吧 (23644)",
+                                             "开源无人机5.8GHz图传电路分析,基于RTC6705，PA:RFPA5542TR13 无人机图传方案 ，无人艇图传电路,  RX5808,长江大学唐老师讲电赛 (12967)"
+                                         ]
+                    },
+                    {
+                        "name":  "xgoduck_hardware",
+                        "topic":  "机器鸭",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  14,
+                        "mention_max_play":  502255,
+                        "mention_titles":  [
+                                               "现场“遛”鸭！黄仁勋带四只机器鸭上台 “能听懂指令、还能翻跟头” (502255)",
+                                               "一只机器鸭有何魔力？让全球玩家疯抢 (34534)",
+                                               "200元带你复刻机器鸭Flashduck，闪猫造物开源 (7355)"
+                                           ],
+                        "topic_hits":  14,
+                        "topic_max_play":  502255,
+                        "topic_titles":  [
+                                             "现场“遛”鸭！黄仁勋带四只机器鸭上台 “能听懂指令、还能翻跟头” (502255)",
+                                             "一只机器鸭有何魔力？让全球玩家疯抢 (34534)",
+                                             "200元带你复刻机器鸭Flashduck，闪猫造物开源 (7355)"
+                                         ]
+                    },
+                    {
+                        "name":  "PrintLab",
+                        "topic":  "3D打印 开源",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  51726,
+                        "topic_titles":  [
+                                             "金属3D打印加工流程，不锈钢；铝合金；钛合金；高温镍基合金都是怎么加工呢，通过视频可以了解金属3D打印的部分过程，以及目前主流的金属3D打印材料 (51726)",
+                                             "打印一颗“跳动的心”！3D打印人体器官，还有多远？ (32206)",
+                                             "【阿瑶】免费开源！UP主原创设计六款公路车整合组件图纸，3D打印在公路车圈的用途？ (30974)"
+                                         ]
+                    },
+                    {
+                        "name":  "DabbleCAD",
+                        "topic":  "涂鸦 CAD",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  19,
+                        "topic_max_play":  794615,
+                        "topic_titles":  [
+                                             "涂鸦骑士（Draw Rider）丨令人崩溃的小单车！ (794615)",
+                                             "[高质量教程]  梦幻的城市涂鸦效果！ (274947)",
+                                             "【圣安地列斯100%完成度】全部涂鸦详细位置 (137233)"
+                                         ]
+                    },
+                    {
+                        "name":  "SOMA",
+                        "topic":  "参数化 建模 浏览器",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  287373,
+                        "topic_titles":  [
+                                             "CAD2020教程-参数化详细讲解（5节课） (287373)",
+                                             "一个案例学会CATIA参数化建模 (37168)",
+                                             "使用MSC ADAMS进行参数化建模及优化设计的内容一种夹紧机构，拨动门闩 (26940)"
+                                         ]
+                    },
+                    {
+                        "name":  "diy-reachy-mini",
+                        "topic":  "Reachy Mini 复刻",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  11,
+                        "mention_max_play":  3599,
+                        "mention_titles":  [
+                                               "升级版 🤖 Reachy Mini 来啦 ！ (3599)",
+                                               "Reachy Mini开箱❗️这桌面机器人也太萌了 (2678)",
+                                               "reachy mini机器人复刻 (1633)"
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  8259,
+                        "topic_titles":  [
+                                             "A键拯救器上新！复古轻克力单摇杆mini新品发售！ (8259)",
+                                             "第一季度回归新风格？疑似hearts2hearts Mini3主打Demo《SHOWS》片段！ (6224)",
+                                             "Mini GT新车资讯12.07！！ (6146)"
+                                         ]
+                    }
+                ]
+}

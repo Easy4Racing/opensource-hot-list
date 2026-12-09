@@ -1,0 +1,133 @@
+{
+    "generated_at":  "2026-12-09T09:53:22",
+    "mode":  "items",
+    "results":  [
+                    {
+                        "name":  "TRELLIS-Studio",
+                        "topic":  "3D 生成",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  2,
+                        "mention_max_play":  27250,
+                        "mention_titles":  [
+                                               "最强免费AI生成3D模型，Hunyuan3D V2.1，支持生成模型+纹理+材质，效果超级强大，8G显存可用! | Hunyuan3D | Trellis (27250)",
+                                               "全新Direct3D V3保姆级教程：8G显存本地图片转3D建模，细节碾压Trellis 2，懒人包一键启动解压即用 (488)"
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  55516,
+                        "topic_titles":  [
+                                             "ZB小技巧！Alpha快速生成3D，轻松解决复杂雕花 (55516)",
+                                             "图片转3d一键生成 (48983)",
+                                             "这可能是全网最简单的用deepseek生成3D模型的教程，只需要3步就能生成一个可以商用的3D模型 (44432)"
+                                         ]
+                    },
+                    {
+                        "name":  "go2-rule-based-inspection-navigation",
+                        "topic":  "四足 巡检 导航",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  19,
+                        "topic_max_play":  229101,
+                        "topic_titles":  [
+                                             "四足机器人助力【智慧电力巡检】 (229101)",
+                                             "巡检机器人——一个小毕设 (15662)",
+                                             "2024 IROS QRC（四足机器人挑战赛）浙大机器人队自主导航运动 (5607)"
+                                         ]
+                    },
+                    {
+                        "name":  "Calibrex",
+                        "topic":  "传感器 标定",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  87515,
+                        "topic_titles":  [
+                                             "传感器原理及应用/3小时期末速成课 (87515)",
+                                             "【撸车师兄】怠速抖动油耗高？洗洗车上这3个传感器试试，普通车主也能做到 (46862)",
+                                             "一小时学完工作中所有传感器知识（行程开关、接近传感器、光电传感器、光纤传感器、激光传感器等等） (35283)"
+                                         ]
+                    },
+                    {
+                        "name":  "doso",
+                        "topic":  "咖啡 doser ESP32",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  19,
+                        "topic_max_play":  12691,
+                        "topic_titles":  [
+                                             "ESP32单片机教程 第六章23红外遥控收发使用arduino开发 (12691)",
+                                             "基于ESP32的电话-WiPhone (12060)",
+                                             "ESP32播放在线音频 使用ESP32-audioI2S 基于Arduino+VSCode+PlatformIO 支付宝盒在线电台 (10082)"
+                                         ]
+                    },
+                    {
+                        "name":  "goggles-bridge",
+                        "topic":  "大疆 眼镜 图传",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  20,
+                        "topic_max_play":  414330,
+                        "topic_titles":  [
+                                             "动态视频｜2999元！它好用吗？大疆SDR图传体验分享 (414330)",
+                                             "无线图传行业颠覆者？大疆Transmission标准套装图传保姆级应用手册 (78275)",
+                                             "大疆可以投屏了！大疆Goggles2眼镜共享飞行画面开启设置教程 (49727)"
+                                         ]
+                    },
+                    {
+                        "name":  "ESP32-Drone",
+                        "topic":  "ESP32 四轴 飞控",
+                        "name_hits":  0,
+                        "name_max_play":  0,
+                        "name_titles":  [
+
+                                        ],
+                        "mention_hits":  0,
+                        "mention_max_play":  0,
+                        "mention_titles":  [
+
+                                           ],
+                        "topic_hits":  19,
+                        "topic_max_play":  173907,
+                        "topic_titles":  [
+                                             "小马哥STM32四轴学习平台--DragonFly四轴PCB硬件设计Altium Designer电路设计课程 (173907)",
+                                             "[自制] 买不起F4飞控，那就做一个E32吧(esp32) (36758)",
+                                             "四轴赛车动态模拟器--电缸篇 (30600)"
+                                         ]
+                    }
+                ]
+}
