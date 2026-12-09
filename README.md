@@ -1,63 +1,88 @@
 # opensource-hot-list · GitHub 冷门新项目日报
 
-自动挖掘 **近期上线、增速快、且尚未被中文自媒体大范围传播** 的 GitHub 开源项目，覆盖三个方向：无人机（drone/UAV/FPV）、无人机关键技术（链路/协议/仿真/感知）、DIY/Maker。
+自动发现近期上线、仍在活跃更新的 GitHub 开源项目，重点关注无人机 / FPV、无人机相关技术，以及 DIY / Maker 项目。每日生成可在线阅读的 HTML 日报，并按日期保存历史报告。
 
-每天 10:00（Asia/Shanghai）产出一份 HTML 日报 + Markdown 存档，已内置 B 站曝光核查。
+## 在线查看
 
-## 口径
+- **最新日报：** <https://easy4racing.github.io/opensource-hot-list/>
+- **历史日报列表：** <https://easy4racing.github.io/opensource-hot-list/reports/>
+- **自动化运行记录：** <https://github.com/Easy4Racing/opensource-hot-list/actions/workflows/daily-report.yml>
 
-| 维度 | 规则 |
+历史归档页会列出已生成的日期。点击日期即可查看当天报告；也可以直接打开日期链接，例如：<https://easy4racing.github.io/opensource-hot-list/reports/2026-12-09.html>。每天新报告生成后会自动加入归档列表。
+
+## 每日自动更新
+
+项目使用 GitHub Actions 在线运行，不需要在个人电脑安装依赖或保持电脑开机。
+
+- **计划时间：** 每天北京时间上午 9:00（`01:00 UTC`）。GitHub Actions 可能因调度负载略有延迟。
+- **手动更新：** 打开上方的 Actions 运行记录，选择 **Daily open-source report → Run workflow**。
+- **发布内容：** 最新 HTML、按日期归档，以及抓取数据会提交回仓库；GitHub Pages 从 `main` 分支的 `/docs` 目录发布网页。
+- **权限：** 工作流需要 `contents: write`。如自动提交失败，请在仓库 **Settings → Actions → General → Workflow permissions** 中允许工作流读写仓库内容。
+
+## 项目筛选口径
+
+| 维度 | 当前规则 |
 |---|---|
-| 新 | `created` ≤ 180 天，排除已"出名"的老项目靠新 star 冒充 |
-| 快 | 优先近 7 日真实涨星（`data/star_history.jsonl` 快照差分），首跑用 `stars/天数` 兜底 |
-| 冷 | 项目本体在 B 站的**第三方**视频 ≤ 2 条且最高播放 < 1000；**作者自营视频不计入**，只记录播放量 |
-| 实 | 排除 fork / 归档 / 破解搬运 / 纯 awesome 列表；`10 ≤ stars ≤ 5000` |
+| 新 | 优先发现创建时间在最近 180 天内的仓库 |
+| 活跃 | 搜索近期有更新的项目；当前抓取窗口为最近 30 天 |
+| 相关 | 围绕无人机 / UAV / FPV、相关技术和 Maker 主题检索，并根据描述过滤无关项目 |
+| 质量 | 排除 fork、归档仓库、明显的破解搬运项目和纯列表类项目 |
+| 增长 | 结合创建时间、Stars、近 7 日快照差分和 GitHub Trending 信息打分；首次观察到的仓库使用 Stars/创建天数作为参考 |
+| B站参考 | 对入选项目执行仓库名检索（尽力而为，可能受 B站限流影响）。检索结果可能有同名误报或遗漏，不能代替人工判断，也不保证每天都能成功查询 |
 
-赛道热度（主题词检索到的视频量）只作背景说明，不作淘汰依据——避免把"赛道热但项目没人讲"的早期项目误杀。
+筛选和打分是自动化的发现工具，结果不代表项目安全性、质量或实际适用性。请查看项目原仓库、许可证和维护状态后再使用。
 
-## 目录结构
+## 仓库结构
 
-```
+```text
+.github/workflows/daily-report.yml  # 每日定时和手动触发的 GitHub Actions 工作流
 scripts/
-  fetch_new_projects.ps1   # GitHub 搜索 + 筛选 + 打分（输出候选 JSON）
-  check_bilibili.ps1       # B站 wbi 签名搜索，核查项目/主题词/别名曝光
-  render_html.ps1          # 候选 JSON → 单页 HTML 日报
-  fetch_github_hot.ps1     # 早期版本：老牌项目榜单（保留作对比）
-data/
-  brief-YYYY-MM-DD.json    # 当日结构化简报
-  star_history.jsonl       # 每日 star 快照，用于计算真实增速
+  fetch_new_projects.ps1            # 搜索 GitHub 仓库、筛选和打分，并更新 Stars 历史
+  check_bilibili.ps1                # 对入选仓库进行 B站同名检索
+  render_daily_report.py            # 生成最新网页和日期归档
+  render_html.ps1                   # 旧版 brief JSON HTML 渲染器
+  fetch_github_hot.ps1              # 早期 GitHub 热门列表脚本
 reports/
-  YYYY-MM-DD.html          # 日报主视图
-  YYYY-MM-DD-new-and-quiet.md   # Markdown 存档
+  latest-new.json                   # 最近一次抓取的候选数据
+  bili-exposure.json                # 最近一次 B站检索数据（如查询成功）
+data/
+  star_history.jsonl                # 每日 Stars 快照，用于估算增长
+  brief-YYYY-MM-DD.json             # 旧版日报数据格式
+  YYYY-MM-DD.html                   # 已有的旧版报告
+
+docs/
+  index.html                        # GitHub Pages 最新日报
+  reports/index.html                # 日期归档目录
+  reports/YYYY-MM-DD.html           # 按日期保存的在线报告
 ```
 
-## 运行
+## 手动运行脚本
+
+在线定时任务是推荐方式。若需要在 Windows 本地调试抓取，可在仓库根目录执行：
 
 ```powershell
-# 1) 抓取候选（自动读 .github_token 或 $env:GITHUB_TOKEN）
+# 抓取并筛选 GitHub 项目，写入 reports/latest-new.json
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts\fetch_new_projects.ps1 -OutFile reports\latest-new.json
 
-# 2) B站曝光核查（串行，每次 6-8 个，遇 -412 风控等 3-5 分钟）
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts\check_bilibili.ps1 -Items "owner/repo|主题词|别名1,别名2"
+# 对入选项目进行 B站同名检索
+$data = Get-Content reports\latest-new.json -Raw | ConvertFrom-Json
+$items = @($data.selected | ForEach-Object { $_.full_name })
+if ($items.Count -gt 0) {
+  powershell -NoProfile -ExecutionPolicy Bypass -File scripts\check_bilibili.ps1 -Items $items -OutFile reports\bili-exposure.json
+}
 
-# 3) 生成 HTML
-powershell -NoProfile -ExecutionPolicy Bypass -File scripts\render_html.ps1 -DataFile data\brief-2026-12-09.json -OutFile reports\2026-12-09.html
+# 生成网页和历史归档（需要 Python 3.9+）
+python scripts\render_daily_report.py --input reports\latest-new.json --bilibili reports\bili-exposure.json --output-dir docs
 ```
 
-## 配置 token
+然后可在浏览器打开 `docs/index.html` 查看最新报告，或打开 `docs/reports/index.html` 查看本地生成的归档列表。手动执行会修改本地文件；要更新在线网页，请通过 GitHub Actions 手动运行，或将生成的更新提交到默认分支。
 
-脚本按以下顺序取 GitHub token：`$env:GITHUB_TOKEN` → 仓库根目录 `.github_token` 文件。
+## GitHub Token
 
-推荐用 [Fine-grained PAT](https://github.com/settings/personal-access-tokens/new)，只给 `Public repositories (read-only)`，写入 `.github_token`（已在 `.gitignore` 中排除，勿提交）：
-
-```powershell
-Set-Content -Path .github_token -Value 'github_pat_xxx' -NoNewline
-```
-
-匿名搜索配额 10 次/分，带 token 为 30 次/分。
+GitHub Actions 使用 GitHub 自动提供的 `github.token`，无需保存个人访问令牌。脚本在本地运行时可设置 `GITHUB_TOKEN` 环境变量；也支持仓库根目录的 `.github_token` 文件，但此文件不得提交到仓库。匿名 GitHub 搜索的配额较低，遇到限流时可在本地配置有公开仓库只读权限的 Fine-grained PAT。
 
 ## 依赖
 
-- Windows PowerShell 5.1（脚本保持纯 ASCII，中文文案放 JSON 的 `ui` 字段）
-- 无第三方模块；GitHub REST API + B站 wbi 接口
-- 定时执行依赖 DSH 的 schedule 工具（RRULE）
+- GitHub Actions：Ubuntu runner、PowerShell、Python 3.12（工作流会配置）
+- 本地调试：Windows PowerShell 5.1 或 PowerShell 7；Python 3.9 或更新版本
+- 数据来源：GitHub REST API、GitHub Trending 页面、B站公开搜索接口
